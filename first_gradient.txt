@@ -1,0 +1,66 @@
+const Hero = () => {
+  return (
+    <div className="relative h-screen w-full overflow-hidden">
+      {/* Gradient Background */}
+      <div 
+        className="absolute inset-0 z-0" 
+        style={{
+          // background: 'radial-gradient(circle at top left, #FDDBB0 0%, #946BCB 35%, #2A3266 70%, #04050C 100%)'
+          background: 'radial-gradient(circle at top left, #FDDBB0 18%, #946BCB 40%, #2A3266 70%, #04050C 100%)'
+        }}
+      ></div>
+
+      {/* Blurred Violet Circle - top middle with lower semicircle visible
+      <div 
+        className="absolute -top-32 z-10 h-[750px] w-[750px] left-[65%] -translate-x-1/2 rounded-full bg-[#7C4FBE]/32 blur-3xl"
+      ></div>
+      
+      Second Blurred Circle - Top Layer
+      <div 
+        className="absolute -top-48 z-20 h-[600px] w-[600px] left-[55%] -translate-x-1/2 rounded-full bg-[#AB87D9]/35 blur-3xl"
+      ></div>  */}
+
+
+
+      {/* Radial Gradient Blurred Circle - center color to outer color */}
+      {/* <div 
+        className="absolute -top-40 left-[60%] z-25 h-[550px] w-[550px] -translate-x-1/2 rounded-full opacity-50 blur-3xl"
+        style={{
+        background: 'radial-gradient(circle, #6C45A9 0%, #543797 100%)'
+      }}
+      ></div> */}
+
+
+
+      {/* Content - Left Aligned */}
+      <div className="relative z-20 flex h-full flex-col justify-center px-8 md:px-16 lg:px-24">
+        <h1 className="font-['Plus_Jakarta_Sans'] mb-8 max-w-2xl text-5xl font-bold text-black md:text-6xl lg:text-7xl">
+          Unlock Top Marketing Talent You Thought Was Out of Reach - <br />
+          <span className="text-white">Now Just One <br/> Click Away!</span>
+        </h1>
+        
+        {/* Updated Button with Purple Glowing Outline */}
+        <button 
+          className="font-['Plus_Jakarta_Sans'] relative w-fit overflow-hidden rounded-full bg-black px-8 py-3 text-lg font-semibold text-white transition hover:bg-black/90"
+          style={{
+            boxShadow: '0 0 20px rgba(171, 135, 217, 0.6), 0 0 40px rgba(171, 135, 217, 0.3)'
+          }}
+        >
+          <span className="relative z-10">Start Project &gt;</span>
+          {/* Gradient outline that fades left to right */}
+          <div 
+            className="absolute inset-0 rounded-full"
+            style={{
+              border: '2px solid transparent',
+              backgroundImage: 'linear-gradient(black, black), linear-gradient(90deg, rgba(171, 135, 217, 0.8) 0%, rgba(171, 135, 217, 0) 100%)',
+              backgroundOrigin: 'border-box',
+              backgroundClip: 'padding-box, border-box'
+            }}
+          ></div>
+        </button>
+      </div>
+    </div>
+  )
+}
+
+export default Hero
