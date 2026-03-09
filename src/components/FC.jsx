@@ -5,7 +5,7 @@ export default function FC() {
       {/* Left — Image */}
       <div className="w-1/2 h-screen overflow-hidden">
         <img
-          src="Mac_Pac.jpg"
+          src="/Mac_Pac.jpg"
           alt="Featured Macaron Collection"
           className="w-full h-full object-cover object-bottom"
         />

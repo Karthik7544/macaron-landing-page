@@ -22,7 +22,7 @@ export default function Flavours() {
 
         {/* Pistachio */}
         <div className="flex flex-col items-center text-center">
-          <img src="Pistachio_Mac.jpg" alt="Pistachio Macaron" className="w-64 h-auto mb-8" />
+          <img src="/Pistachio_Mac.jpg" alt="Pistachio Macaron" className="w-64 h-auto mb-8" />
           <h3
             style={{ fontFamily: "'Cormorant Garamond', serif" }}
             className="text-3xl text-[#A64833] tracking-wide mb-6 transition-transform duration-300 hover:scale-110 cursor-pointer"
@@ -37,7 +37,7 @@ export default function Flavours() {
 
         {/* Chocolate */}
         <div className="flex flex-col items-center text-center">
-          <img src="Chocolate_Mac.jpg" alt="Chocolate Macaron" className="w-64 h-auto mb-8" />
+          <img src="/Chocolate_Mac.jpg" alt="Chocolate Macaron" className="w-64 h-auto mb-8" />
           <h3
             style={{ fontFamily: "'Cormorant Garamond', serif" }}
             className="text-3xl text-[#A64833] tracking-wide mb-6 transition-transform duration-300 hover:scale-110 cursor-pointer"
@@ -52,7 +52,7 @@ export default function Flavours() {
 
         {/* Strawberry */}
         <div className="flex flex-col items-center text-center">
-          <img src="Strawberry_Mac.jpg" alt="Strawberry Macaron" className="w-64 h-auto mb-8" />
+          <img src="/Strawberry_Mac.jpg" alt="Strawberry Macaron" className="w-64 h-auto mb-8" />
           <h3
             style={{ fontFamily: "'Cormorant Garamond', serif" }}
             className="text-3xl text-[#A64833] tracking-wide mb-6 transition-transform duration-300 hover:scale-110 cursor-pointer"

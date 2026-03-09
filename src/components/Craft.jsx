@@ -22,7 +22,7 @@ export default function Craft() {
 
         {/* Step 1 */}
         <div className="flex flex-col items-center">
-          <img src="Pow_Sugar_1.png" alt="Premium Ingredients"
+          <img src="/Pow_Sugar_1.png" alt="Premium Ingredients"
             className="w-48 h-48 object-cover rounded-full mb-6 ring-6 ring-[#EDE8E0] ring-offset-6 ring-offset-[#F4F5EF]" />
           <h3
             style={{ fontFamily: "'Cormorant Garamond', serif" }}
@@ -37,7 +37,7 @@ export default function Craft() {
 
         {/* Step 2 */}
         <div className="flex flex-col items-center">
-          <img src="Mac_Make_1.png" alt="Handcrafted Baking"
+          <img src="/Mac_Make_1.png" alt="Handcrafted Baking"
             className="w-48 h-48 object-cover rounded-full mb-6 ring-6 ring-[#EDE8E0] ring-offset-6 ring-offset-[#F4F5EF]" />
           <h3
             style={{ fontFamily: "'Cormorant Garamond', serif" }}
@@ -52,7 +52,7 @@ export default function Craft() {
 
         {/* Step 3 */}
         <div className="flex flex-col items-center">
-          <img src="Lem_Mac.jpg" alt="Perfect Balance"
+          <img src="/Lem_Mac.jpg" alt="Perfect Balance"
             className="w-48 h-48 object-cover rounded-full mb-6 ring-6 ring-[#EDE8E0] ring-offset-6 ring-offset-[#F4F5EF]" />
           <h3
             style={{ fontFamily: "'Cormorant Garamond', serif" }}

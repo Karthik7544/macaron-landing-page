@@ -11,7 +11,7 @@ export default function Hero() {
       <div className="relative flex items-center justify-center w-[75%]">
         
         <img 
-          src="Macarons.jpg" 
+          src="/Macarons.jpg" 
           alt="Macarons" 
           className="w-full h-auto object-contain mt-30" 
         />

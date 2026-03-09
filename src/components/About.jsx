@@ -12,7 +12,7 @@ export default function About() {
 
           {/* Image */}
           <img
-            src="Mac_Order.jpg"
+            src="/Mac_Order.jpg"
             alt="Macarons"
             className="relative w-[75%] h-auto object-contain"
           />

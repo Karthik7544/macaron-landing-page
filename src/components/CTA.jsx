@@ -4,7 +4,7 @@ export default function CTA() {
 
       {/* Background Image */}
       <img
-        src="White_Mac_1.png"
+        src="/White_Mac_1.png"
         alt="Macarons Background"
         className="absolute inset-0 w-full h-full object-cover"
       />
